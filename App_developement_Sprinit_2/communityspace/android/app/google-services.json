@@ -1,0 +1,44 @@
+{
+  "project_info": {
+    "project_number": "553579726932",
+    "firebase_url": "https://dynosis-proj.firebaseio.com",
+    "project_id": "dynosis-proj",
+    "storage_bucket": "dynosis-proj.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553579726932:android:2c95c794e081fb826dc5c1",
+        "android_client_info": {
+          "package_name": "com.communityspace.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "553579726932-abcdefghijklmnopqrstuvwxyz123456.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyAPIKeyForAndroidConfiguration12345"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "553579726932-iosconfig.apps.googleusercontent.com",
+              "client_type": 1
+            },
+            {
+              "client_id": "553579726932-webconfig.apps.googleusercontent.com",
+              "client_type": 2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
